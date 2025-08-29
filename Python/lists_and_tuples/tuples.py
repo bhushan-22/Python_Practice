@@ -1,0 +1,10 @@
+a = (1,2,3,4,5)
+b = (3,4,5,7,9)
+print(type(a))
+print(a.count(1))
+print(a.index(3))
+print(len(a))
+concatinate = a + b
+print(concatinate)
+print(max(a))
+print(max(b))
